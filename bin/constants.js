@@ -10,7 +10,7 @@ module.exports = {
     '.gitignore',
     'README.md',
     'ai/ai2html-config.json',
-    'patches/parcel-bundler+1.12.3.patch',
+    'patches/parcel-bundler+1.12.5.patch',
     'src/scripts/ai2html-resizer.js',
     'src/styles.css',
     'src/styles/news-ellipsis.css',
